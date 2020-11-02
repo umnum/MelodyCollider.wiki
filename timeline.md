@@ -1,15 +1,16 @@
 # Implemenation Timeline
 
 ## Day 1:
+ - Implement player movement/navigation. 
+ - Must be able to move within the confines of the grid.
+ - Do research into using tone.js library and implementing orb collision
+
+## Day 2:
+
  - Implement the Menu Screen.
  - Starting a game must take you to the grid for Level 1.
  - Must be able to Pause/Unpause and Reset the game.
  - Implement the Sound icon for muting/unmuting the game.
-
-## Day 2:
- - Implement player movement/navigation. 
- - Must be able to move within the confines of the grid.
- - Do research into using the different libraries for sound and orb collision
 
 ## Day 3:
  - Implement sound and orb collision physics. 
