@@ -4,4 +4,4 @@ At the beginning of each level, orbs will light up one by one, playing notes tha
 
 Difficulty of the game will progress with longer sequences, more complex melodies, which also results in more orbs colliding in the grid. Added difficulty can come from adding obstacles, such as moving parts in the grid that can collide with other orbs, making their movement patterns more complex.
 
-There will also be 'safety zones' where you protected from colliding with the other orbs, and where you can listen to the original melodic sequence over and over, including the sequence you have collected so far, to make sure you can continue to grab the right orbs.
+There will also be 'Safety Zones' where you are protected from colliding with the other orbs, and where you can listen to the original melodic sequence over and over, including the sequence you have collected so far, to make sure you can continue to grab the right orbs.
