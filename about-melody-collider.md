@@ -1,0 +1,8 @@
+# Project Summary & Functionality
+Melody Collider is a game that functions a bit like Simon, where you have to select a pattern based on color and melodic sequence. However, instead of pressing down on sound/color pads to select the correct the sequence, you must navigate a grid that is filled with sound/color orbs colliding with each other, and you must collide with the orbs in the right sequence. Colliding with an orb in the wrong order results in a Game Over and you must start the level over again.
+
+At the beginning of each level, orbs will light up one by one, playing notes that form a melodic sequence. These orbs will then scatter around a grid, playing and lighting up in random sequence. You will navigate the grid as a 'colorless' orb, collecting melodic orbs in the correct sequence that they were originally played. Once you collect all the orbs in the correct order, the level is complete.
+
+Difficulty of the game will progress with longer sequences, more complex melodies, which also results in more orbs colliding in the grid. Added difficulty can come from adding obstacles, such as moving parts in the grid that can collide with other orbs, making their movement patterns more complex.
+
+There will also be 'safety zones' where you protected from colliding with the other orbs, and where you can listen to the original melodic sequence over and over, including the sequence you have collected so far, to make sure you can continue to grab the right orbs.
