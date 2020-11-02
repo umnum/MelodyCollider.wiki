@@ -5,5 +5,5 @@ Welcome to the MelodyCollider wiki!
 [Melody Collider Live]()
 
 + [MVP list](mvp-list)
-+ [Timeline] (timeline)
++ [Timeline](timeline)
 + [Wireframes](wireframes)
