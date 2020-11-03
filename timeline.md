@@ -6,16 +6,17 @@
  - Do research into using tone.js library and implementing orb collision
 
 ## Day 2:
+ - Implement sound and orb collision physics. 
+ - Design different grid layouts for the different levels.
+ - Implement visual graphics.
 
+
+## Day 3:
  - Implement the Menu Screen.
  - Starting a game must take you to the grid for Level 1.
  - Must be able to Pause/Unpause and Reset the game.
  - Implement the Sound icon for muting/unmuting the game.
 
-## Day 3:
- - Implement sound and orb collision physics. 
- - Design different grid layouts for the different levels.
- - Implement visual graphics.
 
 ## Day 4:
  - Design and Implement the intro sequence to each level. 
