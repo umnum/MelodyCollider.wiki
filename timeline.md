@@ -7,21 +7,21 @@
 
 ## Day 2:
  - Implement sound and orb collision physics. 
- - Design different grid layouts for the different levels.
  - Implement visual graphics.
 
-
 ## Day 3:
+ - Design and Implement the intro sequence to each level. 
+   Note: These intros give the player the visual/audio queues as to
+         which sequence they must collect as they navigate the grid and collide with other orbs.
+ - Design different grid layouts for the different levels.
+
+## Day 4:
  - Implement the Menu Screen.
  - Starting a game must take you to the grid for Level 1.
  - Must be able to Pause/Unpause and Reset the game.
  - Implement the Sound icon for muting/unmuting the game.
-
-
-## Day 4:
- - Design and Implement the intro sequence to each level. 
- - These intros give the player the visual/audio queues as to
-  which sequence they must collect as they navigate the grid and collide with other orbs.
+ - Refine audio/visual display
+ - Refine collision behavior
 
 ## Day 5:
  - Design the more challenging levels with moving obstacles. 
