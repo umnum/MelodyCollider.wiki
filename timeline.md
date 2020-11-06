@@ -20,12 +20,13 @@
  - Starting a game must take you to the grid for Level 1.
  - Must be able to Pause/Unpause and Reset the game.
  - Implement the Sound icon for muting/unmuting the game.
- - Refine audio/visual display
- - Refine collision behavior
+ - Create About Page
 
 ## Day 5:
  - Design the more challenging levels with moving obstacles. 
  - Implement Safety Zones.
+ - Refine audio/visual display
+ - Refine collision behavior
 
 ## Day 6:
  - Work on the scoring system bonus feature
